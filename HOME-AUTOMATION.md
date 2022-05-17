@@ -8,7 +8,8 @@ https://www.elprocus.com/home-automation-projects-engineering-students/
 Circuit diagram
 
 https://www.electricaltechnology.org/2019/07/smart-home-automation-system.html/amp
- Video 
+  
+Video 
 https://youtu.be/xVY27SrPshY
 
 Project components 
@@ -19,6 +20,8 @@ https://youtu.be/ov2bdkdUfO8
 
 Video
 https://www.instructables.com/Complete-Home-Automation-Pack/
+
+
 Video
 https://youtu.be/mI7Mz3VwL8U
 
