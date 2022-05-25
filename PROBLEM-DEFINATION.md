@@ -8,7 +8,7 @@ NEED STATEMENT : Design a product of budget 2000/- it must be installed in the h
 ## BASIC SURVEY AND REQUIREMENTS
 ![image](https://user-images.githubusercontent.com/104989101/170191166-0e89143d-bcf1-48e0-aa74-1cbdf8dea21c.png)
 
- IDENTIFY CLIENTS OBJECTIVES
+ ### IDENTIFY CLIENTS OBJECTIVES
 *Installing the product in house.
 *product must be user friendly.
 *product must be modern.
@@ -21,7 +21,7 @@ NEED STATEMENT : Design a product of budget 2000/- it must be installed in the h
 *product must be handy.
 
  
-IDENTIFY CLIENTS CONSTRAINTS
+### IDENTIFY CLIENTS CONSTRAINTS
 *product budget must be 2000/-
 *product must be ready in 2 months.
 *number of lights installed in house.
@@ -29,7 +29,7 @@ IDENTIFY CLIENTS CONSTRAINTS
 *product must switch on one light at once.
 
 
-IDENTIFY CLIENTS FUNCTIONS
+### IDENTIFY CLIENTS FUNCTIONS
 *product must send alert message.
 *product must do selective lighting.
 *product must be provided with replaceable lights.
