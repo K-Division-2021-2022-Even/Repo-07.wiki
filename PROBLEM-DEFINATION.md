@@ -6,3 +6,5 @@ NEED STATEMENT : Design a product of budget 2000/- it must be installed in the h
 
 
 ## BASIC SURVEY AND REQUIREMENTS
+BAIC REQUIREMENTS OF USER
+![image](https://user-images.githubusercontent.com/104989101/170191166-0e89143d-bcf1-48e0-aa74-1cbdf8dea21c.png)
