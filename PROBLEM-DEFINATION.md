@@ -9,6 +9,31 @@ NEED STATEMENT : Design a product of budget 2000/- it must be installed in the h
 ![image](https://user-images.githubusercontent.com/104989101/170191166-0e89143d-bcf1-48e0-aa74-1cbdf8dea21c.png)
 
 ### IDENTIFY CLIENTS OBJECTIVES
+*Installing the product in house.
+*product must be user friendly.
+*product must be modern.
+*product must be operated both on battery as well as power supply.
+*product must be fully automatic.
+*product must be portable.
+*product must be in rectangular shape.
+*product must work 24/7.
+*product size must be 6(feet)^3.
+*product must be handy.
+
+#### IDENTIFY CLIENTS CONSTRAINTS
+*product budget must be 2000/-
+*product must be ready in 2 months.
+*number of lights installed in house.
+*product must be operated under selective lighting.
+*product must switch on one light at once.
+
+
+#IDENTIFY CLIENTS FUNCTIONS
+*product must send alert message.
+*product must do selective lighting.
+*product must be provided with replaceable lights.
+*product must operated using apps. 
+ 
 
 
 
